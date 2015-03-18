@@ -15,14 +15,14 @@ Formulario de contacto
 ```html
 <form id="subscriber_form" method="post">
 	
-	<label for="subscriber_name">Nombres</label>
-	<input type="text" name="subscriber_name" id="subscriber_name"> <!-- Opcional -->
+	<label for="subscriber_name">Nombres</label> <!-- Opcional -->
+	<input type="text" name="subscriber_name" id="subscriber_name">
 	
-	<label for="subscriber_email">Email</label>
+	<label for="subscriber_email">Email</label>  <!-- Requerido -->
 	<input type="email" name="subscriber_email" id="subscriber_email">
 	
-	<?php wp_nonce_field('add_subscriber') // requerido ?>
-	<input type="hidden" name="action" value="add_subscriber">
+	<?php wp_nonce_field('add_subscriber'); ?> <!-- Requerido -->
+	<input type="hidden" name="action" value="add_subscriber"> <!-- Requerido -->
 	
 	<button type="submit" id="send_subscriber">Enviar</button>
 
