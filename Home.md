@@ -28,6 +28,14 @@ Formulario de contacto
 
 </form>
 ```
+Si no está definido `admin_url`
+
+```html
+<script>
+var admin_url = '<?php admin_url('admin-ajax.php'); ?>';
+</script>
+```
+
 Script para enviar el formulario usando `ajaxForm`
 
 ```html
