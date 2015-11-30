@@ -52,9 +52,9 @@ Script para enviar el formulario usando `ajaxForm`
               // optionally process data before submitting the form via AJAX
               jQuery('#send_subscriber').attr('disabled', '').text('Enviando');
           },
-          success: function (responseText, statusText, xhr, $form) {
+          success: function (response, statusText, xhr, $form) {
               // code that's executed when the request is processed successfully
-              if (responseText === 1) {
+              if (response.success) {
                   jQuery('#send_subscriber').removeAttr('disabled').text('Éxito');
               } else {
                   jQuery('#send_subscriber').removeAttr('disabled').text('Falló');
